@@ -1,0 +1,17 @@
+.DS_Store
+.env
+.idea/
+.vscode/
+
+backend/.env
+backend/.pytest_cache/
+backend/.ruff_cache/
+backend/.venv/
+backend/__pycache__/
+backend/**/*.py[cod]
+
+frontend/.env
+frontend/dist/
+frontend/node_modules/
+
+*.log
